@@ -39,19 +39,17 @@ for i in range(0,3):
             lose+=1
         else:
             print("something went wrong")
-import os
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 file_path = os.path.join(current_dir, "score.txt")
 
 with open (file_path,"a",encoding="utf-8") as f:
-    score=win
     if(win>lose):
-        f.write(f"{score} \nYou won!🥳")
+        f.write(f"{win} \nYou won!🥳")
     elif (win==lose):
-        f.write(f"{score} \nit's a draw!🙂")
+        f.write(f"{win} \nit's a draw!🙂")
     else:
-        f.write(f"{score} \nYou lose😓\nBetter luck next time")
+        f.write(f"{win} \nYou lose😓\nBetter luck next time")
         
  
                   
