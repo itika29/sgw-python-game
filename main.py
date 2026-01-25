@@ -14,7 +14,7 @@ for i in range(0,3):
     dict ={"s": -1,"g": 0 ,"w":1 }
     youNum= dict[youStr] # user's choice in num
     revDict= {-1:"snake ", 0: "gun", 1 : "water"}
-    print(f" your choice : {revDict[youNum]} \n computer's choice : {revDict[computer]}") # printing respective choices 
+    print(f" your choice : {revDict[youNum]} \ncomputer's choice : {revDict[computer]}") # printing respective choices 
     if(computer == youNum):
         print("It's a draw")
     else: 
